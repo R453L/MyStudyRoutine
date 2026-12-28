@@ -1,5 +1,5 @@
 {
-  "day_index": 3,
+  "day_index": 4,
   "week": 28,
   "eee_order": [
     2,
@@ -12,51 +12,51 @@
   ],
   "non_queues": {
     "\u09ac\u09be\u0982\u09b2\u09be \u09ad\u09be\u09b7\u09be \u0993 \u09b8\u09be\u09b9\u09bf\u09a4\u09cd\u09af": [
-      0,
-      7,
-      6,
-      9,
-      4,
       5,
-      3,
+      7,
+      4,
+      2,
+      9,
       1,
-      8,
       11,
-      10,
-      2
+      6,
+      3,
+      0,
+      8,
+      10
     ],
     "English Language & Literature": [
-      5,
-      10,
-      4,
-      8,
-      2,
-      0,
-      1,
-      3,
       7,
-      6,
+      5,
+      8,
+      10,
       11,
-      9
+      3,
+      9,
+      0,
+      6,
+      2,
+      4,
+      1
     ],
     "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": [
       4,
-      2,
       5,
-      6,
-      3,
+      2,
       1,
-      7,
-      0
+      0,
+      3,
+      6,
+      7
     ],
     "\u0986\u09a8\u09cd\u09a4\u09b0\u09cd\u099c\u09be\u09a4\u09bf\u0995 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": [
-      1,
-      5,
-      0,
-      6,
       4,
       3,
+      1,
+      6,
       7,
+      5,
+      0,
       2
     ],
     "\u09b8\u09be\u09a7\u09be\u09b0\u09a3 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8": [
@@ -84,27 +84,27 @@
       7
     ],
     "\u0997\u09be\u09a3\u09bf\u09a4\u09bf\u0995 \u09af\u09c1\u0995\u09cd\u09a4\u09bf": [
-      4,
-      1,
-      5,
-      0,
-      2,
-      7,
-      3,
-      11,
-      9,
       8,
+      3,
+      2,
+      1,
+      0,
+      6,
       10,
-      6
+      5,
+      9,
+      4,
+      11,
+      7
     ]
   },
   "non_pointers": {
-    "\u09ac\u09be\u0982\u09b2\u09be \u09ad\u09be\u09b7\u09be \u0993 \u09b8\u09be\u09b9\u09bf\u09a4\u09cd\u09af": 12,
-    "English Language & Literature": 12,
-    "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": 8,
-    "\u0986\u09a8\u09cd\u09a4\u09b0\u09cd\u099c\u09be\u09a4\u09bf\u0995 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": 8,
-    "\u09b8\u09be\u09a7\u09be\u09b0\u09a3 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8": 2,
-    "\u0995\u09ae\u09cd\u09aa\u09bf\u0989\u099f\u09be\u09b0 \u0993 \u09a4\u09a5\u09cd\u09af\u09aa\u09cd\u09b0\u09af\u09c1\u0995\u09cd\u09a4\u09bf": 2,
-    "\u0997\u09be\u09a3\u09bf\u09a4\u09bf\u0995 \u09af\u09c1\u0995\u09cd\u09a4\u09bf": 12
+    "\u09ac\u09be\u0982\u09b2\u09be \u09ad\u09be\u09b7\u09be \u0993 \u09b8\u09be\u09b9\u09bf\u09a4\u09cd\u09af": 1,
+    "English Language & Literature": 1,
+    "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": 1,
+    "\u0986\u09a8\u09cd\u09a4\u09b0\u09cd\u099c\u09be\u09a4\u09bf\u0995 \u09ac\u09bf\u09b7\u09af\u09bc\u09be\u09ac\u09b2\u09bf": 1,
+    "\u09b8\u09be\u09a7\u09be\u09b0\u09a3 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8": 3,
+    "\u0995\u09ae\u09cd\u09aa\u09bf\u0989\u099f\u09be\u09b0 \u0993 \u09a4\u09a5\u09cd\u09af\u09aa\u09cd\u09b0\u09af\u09c1\u0995\u09cd\u09a4\u09bf": 3,
+    "\u0997\u09be\u09a3\u09bf\u09a4\u09bf\u0995 \u09af\u09c1\u0995\u09cd\u09a4\u09bf": 1
   }
 }
